@@ -19,7 +19,7 @@ The first step to build the robot is assembling the motors and wheels. First, th
 ![](https://www.flickr.com/photos/163706601@N07/33036047888/in/dateposted-public/lightbox/)
 # Step 6
  With the bread boards and Arduino in place, the wiring now needs to be completed. Follow the chart below for wiring instructions.
-
+![](https://www.flickr.com/photos/163706601@N07/39946534123/in/dateposted-public/)
 # Step 7 
 The robot is now completely assembled and needs to be inspected for functionality!
 ![](https://www.flickr.com/photos/163706601@N07/46186499184/in/dateposted-public/lightbox/)
