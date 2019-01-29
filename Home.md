@@ -13,16 +13,16 @@ The first step to build the robot is assembling the motors and wheels. First, th
  Installation of the battery pack comes next. First, insert the 4 batteries into the battery pack. Next, on the large hole to the rear of the bottom chassis plate and snap the retaining clip into place. 
 # Step 4
  The chassis assembly can now be finished. Snap the nub caster into the rear center slot from the bottom side on the bottom chassis plate. Then, attach the side struts to each corner by snapping them into the bottom plate. Before affixing the top plate, route the cables to their respective sides through the round holes on the top plate, ensuring no wire will be pinched or is running to the incorrect side of the robot. Once that is completed, the top plate is the snapped into place on the side struts. The chassis is now complete.
-![](https://www.flickr.com/photos/163706601@N07/39946487413/in/dateposted-public/lightbox/)
+![](https://github.com/LSBA227/BAE305-Sp19-Lab2/blob/master/Chasis%201.jpeg)
 # Step 5
  Now comes the bread board work. First, insert and solder the header pins onto the power supply stick. Then, insert the pins into the half bread board and set aside. The TB-6612 H-Bridge now needs to be place on the mini bread board. With that completed, the half bread board, mini bread board, and the Arduino can now be placed onto the top chassis plate of the robot. 
-![](https://www.flickr.com/photos/163706601@N07/33036047888/in/dateposted-public/lightbox/)
+![](https://github.com/LSBA227/BAE305-Sp19-Lab2/blob/master/Chasis%203.jpeg)
 # Step 6
  With the bread boards and Arduino in place, the wiring now needs to be completed. Follow the chart below for wiring instructions.
-![](view-source:https://www.flickr.com/photos/163706601@N07/39946534123/in/dateposted-public/)
+![](https://github.com/LSBA227/BAE305-Sp19-Lab2/blob/master/Wire%20Chart.jpg)
 # Step 7 
 The robot is now completely assembled and needs to be inspected for functionality!
-![](https://www.flickr.com/photos/163706601@N07/46186499184/in/dateposted-public/lightbox/)
+![](https://github.com/LSBA227/BAE305-Sp19-Lab2/blob/master/Chasis%202.jpeg)
 # Test Procedure
 The robot will be tested by connecting it to the Arduino program to see if the motors will drive the wheels. The line followers are then tested by covering one sensor at a time. When covered, the motor on the side of covered sensor should speed up and the opposite side should decrease in speed, as if the robot were turning in that respective direction.
 # Test Results
