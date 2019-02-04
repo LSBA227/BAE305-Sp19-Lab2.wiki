@@ -1,5 +1,5 @@
 # Lab 2 - Robot Build
-# By: Lukas Banhidy
+# By: Lukas Banhidy and AJ Smith
 # Summary
 The goal of this lab was to build a functioning robot from the components acquired from Sparkfun. The initial part of the lab was learning how to make correct solders, which would be used later on to to connect electronic components together.
 # Materials
